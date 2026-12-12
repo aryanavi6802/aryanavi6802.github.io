@@ -351,6 +351,7 @@
       </a>
       <div class="hidden md:flex items-center gap-8 text-sm text-muted">
         <a href="#toolkit" class="nav-link hover:text-white transition">toolkit</a>
+        <a href="#experience" class="nav-link hover:text-white transition">experience</a>
         <a href="#projects" class="nav-link hover:text-white transition">projects</a>
         <a href="#education" class="nav-link hover:text-white transition">education</a>
         <a href="#contact" class="nav-link hover:text-white transition">contact</a>
@@ -367,6 +368,7 @@
     <!-- Mobile menu -->
     <div id="mobile-menu" class="md:hidden hidden border-t border-border px-6 pb-4 text-sm">
       <a href="#toolkit" class="block py-2 text-muted hover:text-white transition">toolkit</a>
+      <a href="#experience" class="block py-2 text-muted hover:text-white transition">experience</a>
       <a href="#projects" class="block py-2 text-muted hover:text-white transition">projects</a>
       <a href="#education" class="block py-2 text-muted hover:text-white transition">education</a>
       <a href="#contact" class="block py-2 text-muted hover:text-white transition">contact</a>
@@ -391,9 +393,9 @@
       </h1>
 
       <p class="text-base sm:text-lg text-muted max-w-2xl mx-auto mb-4 leading-relaxed">
-        <span class="text-accent font-semibold">Aryan Avinash Sawant</span> — Computer Engineering graduate pursuing an
-        <span class="text-white">MSCS at the University of Southern California</span>,
-        specializing in AI-driven software and interactive systems.
+        <span class="text-accent font-semibold">Aryan Avinash Sawant</span> — finishing my
+        <span class="text-white">MS in Computer Science at USC</span> (Dec 2026).
+        I build AI tools people can actually trust: LLM apps, data pipelines and full-stack products.
       </p>
 
       <p class="text-sm text-muted/60 font-light mb-10 typing-cursor" id="typed-text"></p>
@@ -565,6 +567,57 @@
   </section>
 
   <!-- ════════════════════════════════════════════
+       EXPERIENCE
+       ════════════════════════════════════════════ -->
+  <section id="experience" class="relative z-10 py-28 px-6">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-16 reveal">
+        <span class="section-tag">// experience</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-white mt-3">Experience</h2>
+        <p class="text-muted mt-3 max-w-lg mx-auto text-sm">Where I've shipped real work for real users.</p>
+      </div>
+
+      <div class="relative pl-12 reveal">
+        <div class="timeline-line"></div>
+        <div class="relative">
+          <div class="timeline-dot"></div>
+          <div
+            class="rounded-xl border border-border bg-card/60 p-6 hover:border-accent/30 transition-all duration-300">
+            <div class="flex flex-wrap items-start justify-between gap-2 mb-3">
+              <div>
+                <h3 class="text-white font-semibold text-base">AI Workflow Orchestrator Intern</h3>
+                <span class="text-sm text-accent">SkyAccess · Los Angeles</span>
+              </div>
+              <span class="text-xs text-muted bg-surface px-3 py-1 rounded-full border border-border">Jul 2026 — Aug
+                2026</span>
+            </div>
+            <ul class="text-sm text-muted space-y-2 list-none">
+              <li class="flex gap-2"><span class="text-accent mt-0.5">▸</span> Leadership was spending hours manually
+                reviewing competitors on Instagram, so I built them an AI analytics platform to do it instead, and handed it over to the team.</li>
+              <li class="flex gap-2"><span class="text-accent mt-0.5">▸</span> Python pipeline pulling data through
+                Apify into a SQLite analytics layer, with an API, a dashboard and an "Ask AI" feature for plain-English questions.</li>
+              <li class="flex gap-2"><span class="text-accent mt-0.5">▸</span> <span><span class="text-purple font-medium">The part I'm proudest of:</span>
+                SQL answers every factual question and the LLM only explains the results, with a guardrail that rejects any answer containing numbers that aren't in the data.</span></li>
+              <li class="flex gap-2"><span class="text-accent mt-0.5">▸</span> Caught data bugs before they reached
+                leadership, like hidden like counts that made one competitor's engagement look like 29.7% when it was really 2.4%.</li>
+              <li class="flex gap-2"><span class="text-accent mt-0.5">▸</span> Built mostly by directing AI coding agents
+                (Claude, Codex, Antigravity) and reviewing every change they made.</li>
+            </ul>
+            <div class="flex flex-wrap gap-2 mt-4">
+              <span class="text-[11px] px-2.5 py-1 rounded-full border tag-ai">LLMs</span>
+              <span class="text-[11px] px-2.5 py-1 rounded-full border tag-ai">Gemini</span>
+              <span class="text-[11px] px-2.5 py-1 rounded-full border tag-web">Python</span>
+              <span class="text-[11px] px-2.5 py-1 rounded-full border tag-ml">SQL</span>
+              <span class="text-[11px] px-2.5 py-1 rounded-full border tag-hw">Apify</span>
+              <span class="text-[11px] px-2.5 py-1 rounded-full border tag-ai">AI Coding Agents</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════
        FEATURED PROJECTS
        ════════════════════════════════════════════ -->
   <section id="projects" class="relative z-10 py-28 px-6">
@@ -577,6 +630,54 @@
       </div>
 
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- ── Shop-SC ──────────────────────── -->
+        <div class="magnetic-card group rounded-2xl border border-border bg-card/80 p-6 flex flex-col reveal"
+          data-magnetic>
+          <div class="flex items-center gap-3 mb-4">
+            <div
+              class="w-10 h-10 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center text-lg">
+              🛡️</div>
+            <div>
+              <h3 class="text-white font-semibold text-base">Shop-SC</h3>
+              <span class="text-xs text-muted">Privacy-First Marketplace</span>
+            </div>
+          </div>
+          <p class="text-sm text-muted leading-relaxed flex-1 mb-5">
+            A privacy-preserving <span class="text-accent font-medium">USC-only student marketplace</span> using
+            <span class="text-accent font-medium">Zero-Knowledge Proofs</span> for access control.
+            No PII stored — listings & chats keyed by stable pseudonyms.
+            Features an <span class="text-purple font-medium">AI chatbot (Tommy Trojan)</span> powered by Groq
+            that surfaces real listings with markdown responses and JWT-gated access.
+            Deployed on <span class="text-orange font-medium">AWS EC2</span> with Docker, Caddy HTTPS and
+            GitHub Actions CI/CD.
+          </p>
+          <div class="flex flex-wrap gap-2 mb-5">
+            <span class="text-[11px] px-2.5 py-1 rounded-full border tag-web">Next.js</span>
+            <span class="text-[11px] px-2.5 py-1 rounded-full border tag-web">Express</span>
+            <span class="text-[11px] px-2.5 py-1 rounded-full border tag-ai">ZKP</span>
+            <span class="text-[11px] px-2.5 py-1 rounded-full border tag-ai">Groq AI</span>
+            <span class="text-[11px] px-2.5 py-1 rounded-full border tag-ml">PostgreSQL</span>
+            <span class="text-[11px] px-2.5 py-1 rounded-full border tag-hw">AWS EC2</span>
+            <span class="text-[11px] px-2.5 py-1 rounded-full border tag-hw">Docker</span>
+          </div>
+          <div class="flex items-center gap-3 text-xs">
+            <a href="https://3-136-222-27.sslip.io" target="_blank" rel="noopener"
+              class="text-accent hover:text-accentHover transition flex items-center gap-1">
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 1v12M1 7l6-6 6 6" />
+              </svg>
+              Live Demo
+            </a>
+            <a href="https://github.com/aryanavi6802/ShopSC" target="_blank" rel="noopener"
+              class="text-accent hover:text-accentHover transition flex items-center gap-1">
+              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 1v12M1 7l6-6 6 6" />
+              </svg>
+              View Code
+            </a>
+          </div>
+        </div>
 
         <!-- ── AI Career Copilot ──────────────── -->
         <div class="magnetic-card group rounded-2xl border border-border bg-card/80 p-6 flex flex-col reveal"
@@ -671,54 +772,6 @@
           </div>
           <div class="flex items-center gap-3 text-xs">
             <a href="https://github.com/aryanavi6802" target="_blank" rel="noopener"
-              class="text-accent hover:text-accentHover transition flex items-center gap-1">
-              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M7 1v12M1 7l6-6 6 6" />
-              </svg>
-              View Code
-            </a>
-          </div>
-        </div>
-
-        <!-- ── Shop-SC ──────────────────────── -->
-        <div class="magnetic-card group rounded-2xl border border-border bg-card/80 p-6 flex flex-col reveal"
-          data-magnetic>
-          <div class="flex items-center gap-3 mb-4">
-            <div
-              class="w-10 h-10 rounded-lg bg-accent/10 border border-accent/20 flex items-center justify-center text-lg">
-              🛡️</div>
-            <div>
-              <h3 class="text-white font-semibold text-base">Shop-SC</h3>
-              <span class="text-xs text-muted">Privacy-First Marketplace</span>
-            </div>
-          </div>
-          <p class="text-sm text-muted leading-relaxed flex-1 mb-5">
-            A privacy-preserving <span class="text-accent font-medium">USC-only student marketplace</span> using
-            <span class="text-accent font-medium">Zero-Knowledge Proofs</span> for access control.
-            No PII stored — listings & chats keyed by stable pseudonyms.
-            Features an <span class="text-purple font-medium">AI chatbot (Tommy Trojan)</span> powered by Groq
-            that surfaces real listings with markdown responses and JWT-gated access.
-            Deployed on <span class="text-orange font-medium">AWS EC2</span> with Docker, Caddy HTTPS and
-            GitHub Actions CI/CD.
-          </p>
-          <div class="flex flex-wrap gap-2 mb-5">
-            <span class="text-[11px] px-2.5 py-1 rounded-full border tag-web">Next.js</span>
-            <span class="text-[11px] px-2.5 py-1 rounded-full border tag-web">Express</span>
-            <span class="text-[11px] px-2.5 py-1 rounded-full border tag-ai">ZKP</span>
-            <span class="text-[11px] px-2.5 py-1 rounded-full border tag-ai">Groq AI</span>
-            <span class="text-[11px] px-2.5 py-1 rounded-full border tag-ml">PostgreSQL</span>
-            <span class="text-[11px] px-2.5 py-1 rounded-full border tag-hw">AWS EC2</span>
-            <span class="text-[11px] px-2.5 py-1 rounded-full border tag-hw">Docker</span>
-          </div>
-          <div class="flex items-center gap-3 text-xs">
-            <a href="https://3-136-222-27.sslip.io" target="_blank" rel="noopener"
-              class="text-accent hover:text-accentHover transition flex items-center gap-1">
-              <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M7 1v12M1 7l6-6 6 6" />
-              </svg>
-              Live Demo
-            </a>
-            <a href="https://github.com/aryanavi6802/ShopSC" target="_blank" rel="noopener"
               class="text-accent hover:text-accentHover transition flex items-center gap-1">
               <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
                 <path d="M7 1v12M1 7l6-6 6 6" />
